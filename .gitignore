@@ -1,0 +1,9 @@
+.env
+node_modules
+.next
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+pnpm-lock.toml
+.DS_Store
+    

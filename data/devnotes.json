@@ -1,0 +1,402 @@
+{
+  "topics": [
+    {
+      "id": "topic-1",
+      "name": "React.js",
+      "slug": "react",
+      "icon": "Atom",
+      "description": "Modern UI library for building scalable interactive web interfaces, hooks, state, and reconciliation.",
+      "category": "Frontend",
+      "color": "#00d8ff"
+    },
+    {
+      "id": "topic-2",
+      "name": "Next.js",
+      "slug": "nextjs",
+      "icon": "Layers",
+      "description": "The React framework for production with App Router, SSR, SSG, Server Components, and Server Actions.",
+      "category": "Frontend",
+      "color": "#ffffff"
+    },
+    {
+      "id": "topic-3",
+      "name": "JavaScript",
+      "slug": "javascript",
+      "icon": "FileCode",
+      "description": "Deep dive into execution context, event loop, promises, prototypes, and asynchronous JS engine internals.",
+      "category": "Frontend",
+      "color": "#f7df1e"
+    },
+    {
+      "id": "topic-4",
+      "name": "TypeScript",
+      "slug": "typescript",
+      "icon": "Code2",
+      "description": "Static typing system, generics, conditional types, utility types, and enterprise architecture patterns.",
+      "category": "Frontend",
+      "color": "#3178c6"
+    },
+    {
+      "id": "topic-5",
+      "name": "Docker",
+      "slug": "docker",
+      "icon": "Container",
+      "description": "Containerization, Dockerfile optimizations, multi-stage builds, networking, volumes, and Compose.",
+      "category": "DevOps & Cloud",
+      "color": "#2496ed"
+    },
+    {
+      "id": "topic-6",
+      "name": "Redis",
+      "slug": "redis",
+      "icon": "Database",
+      "description": "In-memory key-value data store, caching strategies, eviction policies, pub/sub, and persistent data structures.",
+      "category": "Backend",
+      "color": "#dc382d"
+    },
+    {
+      "id": "topic-7",
+      "name": "System Design",
+      "slug": "system-design",
+      "icon": "Network",
+      "description": "Scalable system architectures, load balancing, rate limiting, microservices, consistency, and partitioning.",
+      "category": "System Architecture",
+      "color": "#a855f7"
+    },
+    {
+      "id": "topic-8",
+      "name": "Node.js",
+      "slug": "nodejs",
+      "icon": "Server",
+      "description": "Asynchronous event-driven JavaScript runtime, libuv event loop, streams, clusters, and worker threads.",
+      "category": "Backend",
+      "color": "#539e43"
+    },
+    {
+      "id": "topic-9",
+      "name": "Express.js",
+      "slug": "express",
+      "icon": "Cpu",
+      "description": "Minimalist web application framework for Node.js, middleware pipelines, routing, and REST API design.",
+      "category": "Backend",
+      "color": "#64748b"
+    },
+    {
+      "id": "topic-10",
+      "name": "MongoDB",
+      "slug": "mongodb",
+      "icon": "HardDrive",
+      "description": "NoSQL document database, aggregation framework, indexing, replica sets, and sharding architecture.",
+      "category": "Databases",
+      "color": "#47a248"
+    },
+    {
+      "id": "topic-11",
+      "name": "SQL & RDBMS",
+      "slug": "sql",
+      "icon": "Table",
+      "description": "Relational database management, ACID transactions, complex queries, indexing strategies, and normalization.",
+      "category": "Databases",
+      "color": "#336791"
+    },
+    {
+      "id": "topic-12",
+      "name": "AWS Cloud",
+      "slug": "aws",
+      "icon": "Cloud",
+      "description": "Cloud infrastructure services including EC2, S3, ECS, Lambda, CloudFront, IAM, and VPC networking.",
+      "category": "DevOps & Cloud",
+      "color": "#ff9900"
+    },
+    {
+      "id": "topic-13",
+      "name": "DSA & Algorithms",
+      "slug": "dsa",
+      "icon": "Binary",
+      "description": "Data structures, Big-O analysis, sliding window, two pointers, graphs BFS/DFS, dynamic programming patterns.",
+      "category": "CS Fundamentals",
+      "color": "#ec4899"
+    },
+    {
+      "id": "topic-14",
+      "name": "Git & GitHub",
+      "slug": "git",
+      "icon": "GitBranch",
+      "description": "Distributed version control, branching strategies, rebasing, bisect, cherry-picking, and CI/CD pipelines.",
+      "category": "DevOps & Cloud",
+      "color": "#f05032"
+    },
+    {
+      "id": "topic-15",
+      "name": "Backend Architecture",
+      "slug": "backend",
+      "icon": "Workflow",
+      "description": "API design guidelines, authentication mechanisms (JWT, OAuth2), rate limiting, security, and messaging queues.",
+      "category": "Backend",
+      "color": "#10b981"
+    },
+    {
+      "id": "topic-16",
+      "name": "Frontend Performance",
+      "slug": "frontend",
+      "icon": "Layout",
+      "description": "Web Vitals optimization, DOM reconciliation, lazy loading, memory leak prevention, and modern CSS.",
+      "category": "Frontend",
+      "color": "#06b6d4"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-docker-basics",
+      "title": "What is Docker? Fundamentals, Containerization & Architecture",
+      "slug": "docker-basics",
+      "topicSlug": "docker",
+      "subcategorySlug": "basics",
+      "excerpt": "Comprehensive guide to containerization, Docker Engine architecture, images, containers, and why containers revolutionize software deployment.",
+      "status": "published",
+      "readTimeMinutes": 6,
+      "isPopular": true,
+      "viewCount": 1420,
+      "author": {
+        "name": "Bhakti Agrawal",
+        "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=250&q=80",
+        "role": "Full-Stack & Systems Architect"
+      },
+      "tags": [
+        "docker",
+        "devops",
+        "containers",
+        "virtualization",
+        "architecture"
+      ],
+      "createdAt": "2026-05-10T10:00:00Z",
+      "updatedAt": "2026-05-12T14:30:00Z",
+      "content": "\n# What is Docker?\n\n**Docker** is an open-source platform that enables developers to automate the deployment, scaling, and management of applications inside lightweight, isolated environments called **containers**.\n\nUnlike traditional Virtual Machines (VMs) that require a full guest operating system, Docker containers share the host operating system kernel while isolating application dependencies.\n\n> [!NOTE]\n> **Key Takeaway**: Containers package software together with all code, runtime environment, system tools, and libraries needed to guarantee it runs identically in development, staging, and production environments.\n\n---\n\n## Why Docker? (Virtual Machines vs Containers)\n\n| Feature | Virtual Machines (VMs) | Docker Containers |\n| :--- | :--- | :--- |\n| **OS Footprint** | Heavy (Includes Full Guest OS ~Gigas) | Lightweight (Shares Host Kernel ~MBs) |\n| **Boot Speed** | Slow (Minutes) | Instant (Milliseconds) |\n| **Performance** | Overhead from Hypervisor layer | Near-native bare metal speed |\n| **Density** | Runs fewer instances per host | High density (Hundreds per host) |\n\n---\n\n## Docker Engine Core Architecture\n\nDocker uses a **client-server architecture**. The Docker client talks to the Docker daemon (`dockerd`), which does the heavy lifting of building, running, and distributing your Docker containers.\n\n![Docker Architecture Diagram](/diagrams/docker-architecture.svg)\n\n### Key Architectural Components\n\n1. **Docker Daemon (`dockerd`)**: The background process managing Docker objects such as images, containers, networks, and volumes.\n2. **Docker Client (`docker` CLI)**: The primary command-line tool developers use to interact with Docker.\n3. **Docker Images**: Read-only templates containing application source code and runtime instructions.\n4. **Docker Containers**: Runnable instances of a Docker image.\n5. **Docker Registry**: Storage repository for Docker images (e.g., Docker Hub, AWS ECR).\n\n---\n\n## Practical Hands-On Example\n\nHere is how you define a minimal Node.js application environment using a `Dockerfile`:\n\n```dockerfile\n# Step 1: Use an official lightweight Node.js base image\nFROM node:20-alpine AS base\n\n# Step 2: Set working directory inside container\nWORKDIR /app\n\n# Step 3: Copy package dependencies\nCOPY package*.json ./\n\n# Step 4: Install production dependencies\nRUN npm ci --only=production\n\n# Step 5: Copy application code\nCOPY . .\n\n# Step 6: Expose application port\nEXPOSE 3000\n\n# Step 7: Define start command\nCMD [\"npm\", \"start\"]\n```\n\n### Common Docker Commands Cheatsheet\n\n```bash\n# Build a Docker image from current directory Dockerfile\ndocker build -t devnotes-app:1.0 .\n\n# Run container in detached mode (-d) mapping port 3000\ndocker run -d -p 3000:3000 --name devnotes-container devnotes-app:1.0\n\n# List all actively running containers\ndocker ps\n\n# Inspect logs of a container\ndocker logs -f devnotes-container\n\n# Execute interactive shell inside running container\ndocker exec -it devnotes-container sh\n```\n\n---\n\n## Summary & Best Practices\n\n- Always use minimal base images like **Alpine** to reduce attack surface and build sizes.\n- Utilize **Multi-stage builds** to isolate build tools from final production artifacts.\n- Never store secrets or API keys inside Docker images—pass them dynamically using environment variables or Docker Secrets.\n"
+    },
+    {
+      "id": "note-redis-caching",
+      "title": "Redis In-Memory Architecture & Advanced Caching Strategies",
+      "slug": "redis-caching",
+      "topicSlug": "redis",
+      "subcategorySlug": "caching",
+      "excerpt": "Master Redis data structures, Cache-Aside pattern, Cache Eviction Policies (LRU, LFU), and TTL to design high-throughput low-latency applications.",
+      "status": "published",
+      "readTimeMinutes": 8,
+      "isPopular": true,
+      "viewCount": 1890,
+      "author": {
+        "name": "Bhakti Agrawal",
+        "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=250&q=80",
+        "role": "Full-Stack & Systems Architect"
+      },
+      "tags": [
+        "redis",
+        "caching",
+        "system-design",
+        "backend",
+        "performance"
+      ],
+      "createdAt": "2026-05-12T09:00:00Z",
+      "updatedAt": "2026-05-14T11:20:00Z",
+      "content": "\n# Redis In-Memory Architecture & Caching Strategies\n\n**Redis** (Remote Dictionary Server) is an ultra-fast, in-memory data structure store used as a database, cache, streaming engine, and message broker. Because Redis stores all data in primary memory (RAM), read and write ops operate in **sub-millisecond latency**.\n\n---\n\n## Redis Caching Architecture Flow\n\nThe standard production caching pattern is **Cache-Aside (Lazy Loading)**. \n\nWhen a user requests data, the application checks Redis first. If found (**Cache Hit**), data is returned instantly. If missing (**Cache Miss**), data is fetched from the primary relational database, cached in Redis with a TTL (Time To Live), and returned.\n\n![Redis Caching Flow](/diagrams/redis-caching-flow.svg)\n\n---\n\n## Core Redis Data Structures\n\nRedis is not just a plain key-value store. It supports rich native data structures:\n\n1. **Strings**: Binary-safe strings, integers, counters (`INCRBY`).\n2. **Hashes**: Maps between string fields and string values (`HSET`, `HGETALL`). Perfect for user profile objects.\n3. **Lists**: Collections of string elements ordered by insertion (`LPUSH`, `RPOP`). Ideal for queues.\n4. **Sets**: Unordered collections of unique strings (`SADD`, `SINTER`).\n5. **Sorted Sets (ZSets)**: Unique elements ordered by floating-point scores. Essential for leaderboards and rate limiters.\n\n---\n\n## Production Node.js & Redis Code Example\n\nHere is a resilient implementation of the Cache-Aside pattern using Redis in Node.js:\n\n```javascript\nconst Redis = require('ioredis');\nconst redis = new Redis({\n  host: process.env.REDIS_HOST || '127.0.0.1',\n  port: 6379,\n  maxRetriesPerRequest: 3,\n});\n\nasync function getNoteById(noteId) {\n  const cacheKey = `note:${noteId}`;\n\n  try {\n    // 1. Check Redis Cache\n    const cachedData = await redis.get(cacheKey);\n    if (cachedData) {\n      console.log('⚡ [CACHE HIT] Returning data from Redis');\n      return JSON.parse(cachedData);\n    }\n\n    console.log('🐢 [CACHE MISS] Fetching from SQL database...');\n    // 2. Fetch from Database\n    const note = await db.query('SELECT * FROM notes WHERE id = $1', [noteId]);\n\n    if (note.rows.length > 0) {\n      const noteData = note.rows[0];\n      // 3. Save to Redis with 1 Hour Expiration (3600s)\n      await redis.set(cacheKey, JSON.stringify(noteData), 'EX', 3600);\n      return noteData;\n    }\n\n    return null;\n  } catch (error) {\n    console.error('Redis error, falling back gracefully to DB:', error);\n    // Graceful degradation: Fall back to DB query directly if Redis fails\n    const fallbackNote = await db.query('SELECT * FROM notes WHERE id = $1', [noteId]);\n    return fallbackNote.rows[0] || null;\n  }\n}\n```\n\n---\n\n## Cache Eviction Policies\n\nWhen Redis reaches max memory capacity, it enforces eviction strategies:\n\n> [!IMPORTANT]\n> - **volatile-lru**: Removes least recently used keys among those with an explicit TTL expiration.\n> - **allkeys-lru**: Evicts least recently used keys across all stored data. *(Recommended for generic caching)*.\n> - **allkeys-lfu**: Evicts least frequently used keys.\n"
+    },
+    {
+      "id": "note-react-hooks",
+      "title": "Deep Dive into React 19 Hooks, Fiber Engine & State Synchronization",
+      "slug": "react-hooks-deep-dive",
+      "topicSlug": "react",
+      "subcategorySlug": "hooks",
+      "excerpt": "Master useEffect lifecycle, useMemo vs useCallback optimization, custom hook design patterns, and how React Fiber reconciles virtual DOM trees.",
+      "status": "published",
+      "readTimeMinutes": 10,
+      "isPopular": true,
+      "viewCount": 2310,
+      "author": {
+        "name": "Bhakti Agrawal",
+        "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=250&q=80",
+        "role": "Full-Stack & Systems Architect"
+      },
+      "tags": [
+        "react",
+        "javascript",
+        "hooks",
+        "performance",
+        "frontend"
+      ],
+      "createdAt": "2026-05-15T08:00:00Z",
+      "updatedAt": "2026-05-18T16:00:00Z",
+      "content": "\n# React 19 Hooks & Reconciliation Deep Dive\n\nReact revolutionized web frontend development by shifting from manual DOM manipulation to a declarative state-driven model powered by **Virtual DOM** and the **React Fiber Reconciler**.\n\n---\n\n## Understanding `useEffect` & Dependency Arrays\n\n`useEffect` synchronizes a React component with external systems (APIs, WebSockets, DOM event listeners).\n\n```tsx\nimport { useState, useEffect } from 'react';\n\nexport function NoteViewer({ noteId }: { noteId: string }) {\n  const [note, setNote] = useState<any>(null);\n  const [loading, setLoading] = useState(true);\n\n  useEffect(() => {\n    let isMounted = true;\n    const controller = new AbortController();\n\n    async function fetchNote() {\n      setLoading(true);\n      try {\n        const response = await fetch(`/api/notes/${noteId}`, {\n          signal: controller.signal\n        });\n        const data = await response.json();\n        if (isMounted) setNote(data);\n      } catch (err: any) {\n        if (err.name !== 'AbortError') console.error('Fetch error:', err);\n      } finally {\n        if (isMounted) setLoading(false);\n      }\n    }\n\n    fetchNote();\n\n    // Clean-up function to prevent race conditions & memory leaks\n    return () => {\n      isMounted = false;\n      controller.abort();\n    };\n  }, [noteId]);\n\n  if (loading) return <div className=\"animate-pulse\">Loading note...</div>;\n  return <article>{note?.title}</article>;\n}\n```\n\n---\n\n## When to use `useMemo` and `useCallback`\n\n> [!TIP]\n> Do NOT wrap every single calculation or function in `useMemo` or `useCallback`. The overhead of memory allocation and dependency comparisons can exceed simple re-renders!\n\n### Quick Comparison Matrix\n\n- **`useMemo`**: Caches the **result value** of a complex calculation between renders.\n- **`useCallback`**: Caches the **function reference** itself so child components wrapped in `React.memo` don't re-render unnecessarily.\n\n```tsx\n// Caching expensive search filtering\nconst filteredNotes = useMemo(() => {\n  return allNotes.filter(note => \n    note.title.toLowerCase().includes(searchQuery.toLowerCase()) ||\n    note.tags.some(tag => tag.includes(searchQuery))\n  );\n}, [allNotes, searchQuery]);\n\n// Caching callback reference for child component\nconst handleSelectNote = useCallback((id: string) => {\n  setActiveNoteId(id);\n}, []);\n```\n"
+    },
+    {
+      "id": "note-nextjs-app-router",
+      "title": "Next.js App Router Architecture: Server Components, Streaming & Rendering",
+      "slug": "nextjs-app-router-architecture",
+      "topicSlug": "nextjs",
+      "subcategorySlug": "app-router",
+      "excerpt": "Explore React Server Components (RSC), Dynamic vs Static Rendering, Suspense streaming, and Next.js 14 multi-layer caching architecture.",
+      "status": "published",
+      "readTimeMinutes": 9,
+      "isPopular": true,
+      "viewCount": 1950,
+      "author": {
+        "name": "Bhakti Agrawal",
+        "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=250&q=80",
+        "role": "Full-Stack & Systems Architect"
+      },
+      "tags": [
+        "nextjs",
+        "react",
+        "ssr",
+        "fullstack",
+        "architecture"
+      ],
+      "createdAt": "2026-05-18T10:00:00Z",
+      "updatedAt": "2026-05-20T12:00:00Z",
+      "content": "\n# Next.js App Router Architecture\n\nThe Next.js **App Router** introduces a paradigm shift in full-stack web building by natively adopting **React Server Components (RSC)**.\n\n![Next.js Request Lifecycle](/diagrams/nextjs-request-lifecycle.svg)\n\n---\n\n## React Server Components (RSC) vs Client Components\n\n- **Server Components (Default)**: Rendered exclusively on the server. Zero JavaScript shipped to the browser bundle, direct access to backend resources (databases, file system).\n- **Client Components (`'use client'`)**: Hydrated in the browser to provide interactivity, state (`useState`), effects (`useEffect`), and DOM listeners.\n\n---\n\n## Server Action Implementation Example\n\n```typescript\n// app/actions/notes.ts\n'use server'\n\nimport { revalidatePath } from 'next/cache';\nimport { db } from '@/lib/db';\n\nexport async function createNoteAction(formData: FormData) {\n  const title = formData.get('title') as string;\n  const content = formData.get('content') as string;\n  const topicSlug = formData.get('topicSlug') as string;\n\n  if (!title || !content) {\n    throw new Error('Title and content are required fields.');\n  }\n\n  const newNote = await db.notes.create({\n    title,\n    content,\n    topicSlug,\n    slug: title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),\n    status: 'published',\n    createdAt: new Date().toISOString()\n  });\n\n  // Revalidate cache for static pages\n  revalidatePath('/notes');\n  revalidatePath(`/notes/${topicSlug}`);\n\n  return { success: true, noteId: newNote.id };\n}\n```\n"
+    },
+    {
+      "id": "note-system-design-scalability",
+      "title": "System Design 101: Designing High Availability & Horizontal Scalability",
+      "slug": "system-design-scalability",
+      "topicSlug": "system-design",
+      "subcategorySlug": "scalability",
+      "excerpt": "Comprehensive blueprint for designing systems that scale from 1K to 10M active users: Load balancers, API gateways, database sharding, and message queues.",
+      "status": "published",
+      "readTimeMinutes": 12,
+      "isPopular": true,
+      "viewCount": 3100,
+      "author": {
+        "name": "Bhakti Agrawal",
+        "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=250&q=80",
+        "role": "Full-Stack & Systems Architect"
+      },
+      "tags": [
+        "system-design",
+        "scalability",
+        "microservices",
+        "architecture",
+        "backend"
+      ],
+      "createdAt": "2026-05-20T14:00:00Z",
+      "updatedAt": "2026-05-22T18:00:00Z",
+      "content": "\n# Designing Scalable System Architectures\n\nWhen scaling applications from thousands to millions of concurrent users, single-server monolithic setups fail. We must design for **horizontal scalability**, **fault tolerance**, and **high availability**.\n\n![System Design Microservices Architecture](/diagrams/system-design-architecture.svg)\n\n---\n\n## Core Building Blocks of Scalable Systems\n\n1. **DNS & CDN (Content Delivery Network)**: Route 53 & Cloudflare edge nodes serve static assets (JS, CSS, images) near the user with sub-20ms latency.\n2. **Load Balancer (ALB)**: Distributes incoming web traffic across multiple application server instances in auto-scaling groups.\n3. **API Gateway**: Handles rate limiting, authentication verification, SSL termination, and request routing to microservices.\n4. **Caching Layer (Redis/Memcached)**: Offloads read queries from relational databases.\n5. **Database Primary / Replica & Sharding**: Separates write operations (Primary DB) from read operations (Read Replicas).\n6. **Asynchronous Message Queues (Kafka / RabbitMQ)**: Decouples heavy computations (image processing, email sending) from HTTP response cycles.\n\n---\n\n## CAP Theorem & System Trade-offs\n\nThe **CAP Theorem** states that a distributed data store can simultaneously provide at most two of the following three guarantees:\n\n> [!WARNING]\n> - **Consistency (C)**: Every read receives the most recent write or an error.\n> - **Availability (A)**: Every non-failing node returns a non-error response.\n> - **Partition Tolerance (P)**: The system continues to operate despite network partition drops.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-react-1",
+      "question": "What is the React Virtual DOM and how does the reconciliation process work?",
+      "topicSlug": "react",
+      "difficulty": "Medium",
+      "tags": [
+        "react",
+        "virtual-dom",
+        "reconciliation",
+        "fiber"
+      ],
+      "status": "published",
+      "createdAt": "2026-05-01T00:00:00Z",
+      "updatedAt": "2026-05-01T00:00:00Z",
+      "answer": "The **Virtual DOM (VDOM)** is a lightweight, in-memory JavaScript representation of the actual DOM nodes.\n\nWhen a component's state or props change, React constructs a new Virtual DOM tree. It then compares this new tree with the previous Virtual DOM tree using a heuristic diffing algorithm called **Reconciliation**.\n\n### How Reconciliation Works:\n1. **Diffing Trees**: React compares root elements. If element types differ (e.g., `<div>` changed to `<span>`), React tears down the entire tree and builds a new one.\n2. **Keyed Lists**: When rendering lists, React uses the `key` prop to match children between renders, minimizing costly DOM node movement.\n3. **Fiber Reconciler**: Introduced in React 16, Fiber splits work into incremental units, allowing React to pause, resume, or abort rendering work based on browser priority queues.",
+      "codeExample": "// Bad list rendering without unique keys\n{items.map((item, index) => <li key={index}>{item.title}</li>)}\n\n// Recommended list rendering with unique ID\n{items.map(item => <li key={item.id}>{item.title}</li>)}"
+    },
+    {
+      "id": "q-docker-1",
+      "question": "What is the difference between Docker COPY and ADD directives in a Dockerfile?",
+      "topicSlug": "docker",
+      "difficulty": "Easy",
+      "tags": [
+        "docker",
+        "dockerfile",
+        "devops"
+      ],
+      "status": "published",
+      "createdAt": "2026-05-02T00:00:00Z",
+      "updatedAt": "2026-05-02T00:00:00Z",
+      "answer": "Both **`COPY`** and **`ADD`** copy files from the host filesystem into the Docker image filesystem, but they differ in capabilities:\n\n1. **`COPY` (Recommended)**: Simply copies local files/directories from the build context into the container. It is transparent and safe.\n2. **`ADD`**: In addition to local file copying, `ADD` can automatically extract tar archives (`.tar.gz`) and download files directly from remote URLs.\n\n> **Best Practice**: Use `COPY` for all standard code/file copying. Only use `ADD` if you explicitly need automatic `.tar` archive extraction.",
+      "codeExample": "# Preferred standard file copy\nCOPY package.json ./\n\n# Automatic archive extraction (Use with caution)\nADD archive.tar.gz /var/www/html/"
+    },
+    {
+      "id": "q-redis-1",
+      "question": "Explain the Cache-Aside pattern vs Write-Through and Write-Back caching in Redis.",
+      "topicSlug": "redis",
+      "difficulty": "Hard",
+      "tags": [
+        "redis",
+        "caching",
+        "system-design"
+      ],
+      "status": "published",
+      "createdAt": "2026-05-03T00:00:00Z",
+      "updatedAt": "2026-05-03T00:00:00Z",
+      "answer": "Different caching strategies balance performance, data consistency, and database write stress:\n\n### 1. Cache-Aside (Lazy Loading)\nThe application handles cache interaction directly. Reads check Redis first; on miss, data is read from DB and populated into Redis. Writes update DB directly and invalidate cache key.\n* **Pros**: Cache only stores requested data.\n* **Cons**: Potential cache miss latency on first read.\n\n### 2. Write-Through Caching\nApplication writes to Cache first, and the Cache immediately writes synchronously to the Database before returning success.\n* **Pros**: Cache is never stale.\n* **Cons**: Write latency is higher due to dual write.\n\n### 3. Write-Back (Write-Behind) Caching\nApplication writes to Cache, which acknowledges immediately. Cache asynchronously batches writes to the underlying Database.\n* **Pros**: Ultra-fast write throughput.\n* **Cons**: Risk of data loss if Redis crashes before async DB write completes."
+    },
+    {
+      "id": "q-js-1",
+      "question": "Explain the JavaScript Event Loop, Call Stack, Microtask Queue, and Macrotask Queue.",
+      "topicSlug": "javascript",
+      "difficulty": "Medium",
+      "tags": [
+        "javascript",
+        "event-loop",
+        "async",
+        "promises"
+      ],
+      "status": "published",
+      "createdAt": "2026-05-04T00:00:00Z",
+      "updatedAt": "2026-05-04T00:00:00Z",
+      "answer": "JavaScript is single-threaded, but achieves asynchronous execution via the **Event Loop**.\n\n1. **Call Stack**: Executes synchronous code line-by-line.\n2. **Microtask Queue**: High priority queue holding `Promise.then()`, `async/await`, `queueMicrotask()`, and `MutationObserver`.\n3. **Macrotask (Task) Queue**: Holds `setTimeout()`, `setInterval()`, `setImmediate()`, and I/O callbacks.\n\n### Execution Priority Order:\n1. Execute all synchronous code on the Call Stack until empty.\n2. Flush **ALL** jobs in the Microtask Queue before moving on.\n3. Pick **ONE** job from the Macrotask Queue and run it.\n4. Repeat loop.",
+      "codeExample": "console.log('1');\n\nsetTimeout(() => console.log('2: Macrotask'), 0);\n\nPromise.resolve().then(() => console.log('3: Microtask'));\n\nconsole.log('4');\n\n// Output order: 1, 4, 3: Microtask, 2: Macrotask"
+    },
+    {
+      "id": "q-sys-1",
+      "question": "How would you design a distributed Rate Limiter (e.g. 100 requests per minute)?",
+      "topicSlug": "system-design",
+      "difficulty": "Hard",
+      "tags": [
+        "system-design",
+        "redis",
+        "rate-limiting",
+        "algorithms"
+      ],
+      "status": "published",
+      "createdAt": "2026-05-05T00:00:00Z",
+      "updatedAt": "2026-05-05T00:00:00Z",
+      "answer": "A distributed **Rate Limiter** protects API endpoints from abusive traffic and Denial of Service (DoS) attacks.\n\n### Algorithm Choices:\n1. **Token Bucket**: Tokens are added to a bucket at fixed rate. Requests consume tokens. (Handles burst traffic well).\n2. **Leaky Bucket**: Requests enter queue and leak out at constant rate.\n3. **Sliding Window Log / Counter (Redis)**: Uses Redis Sorted Sets (`ZSET`) or atomic counters (`INCR` + `EXPIRE`).\n\n### Redis Sliding Window Implementation:\nMaintain a Redis `ZSET` for each user IP where score and member are timestamp in milliseconds.\n1. Remove all entries older than `now - 60,000ms` (`ZREMRANGEBYSCORE`).\n2. Count remaining elements in `ZSET` (`ZCARD`).\n3. If count exceeds limit (100), reject request with HTTP 429 Too Many Requests.\n4. Otherwise add current request timestamp (`ZADD`) and proceed."
+    }
+  ],
+  "images": [
+    {
+      "id": "diag-docker-arch",
+      "title": "Docker Architecture Overview",
+      "url": "/diagrams/docker-architecture.svg",
+      "alt": "Diagram showing Docker Client, Docker Host with Containers & Images, and Docker Registry",
+      "category": "Docker",
+      "uploadedAt": "2026-05-10"
+    },
+    {
+      "id": "diag-redis-cache",
+      "title": "Redis Caching Pattern Flow",
+      "url": "/diagrams/redis-caching-flow.svg",
+      "alt": "Flow chart depicting Cache-Aside pattern with Redis and SQL Database",
+      "category": "Redis",
+      "uploadedAt": "2026-05-12"
+    },
+    {
+      "id": "diag-next-lifecycle",
+      "title": "Next.js App Router Request Lifecycle",
+      "url": "/diagrams/nextjs-request-lifecycle.svg",
+      "alt": "Request lifecycle flow from Client through Edge Middleware, React Server Components to Client Hydration",
+      "category": "Next.js",
+      "uploadedAt": "2026-05-14"
+    },
+    {
+      "id": "diag-system-design",
+      "title": "High Availability Scalable System Architecture",
+      "url": "/diagrams/system-design-architecture.svg",
+      "alt": "Scalable web architecture diagram with Route 53, ALB, API Gateway, Microservices, Redis Cache and Primary/Replica DB",
+      "category": "System Design",
+      "uploadedAt": "2026-05-15"
+    }
+  ]
+}
